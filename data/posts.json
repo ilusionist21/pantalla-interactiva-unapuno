@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-11-28T21:42:27.447339+00:00",
+    "last_sync": "2026-11-29T02:40:57.869939+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "RECTOR DANTE SALAS SUPERVISA FUNCIONAMIENTO DEL COMEDOR UNIVERSITARIO EN LA SEDE JULI DE LA ...",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "29 Nov 2026, 02:03 UTC",
+      "published_at": "2026-11-29T02:03:19.662000+00:00",
+      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/927574699_2205155060323427_8561800607175253839_n.png?stp=dst-jpg_tt6&cstp=mx1495x996&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1351onJ09AQ7kNvwGsdm3D&_nc_oc=AdoOtwOzGAiULuxGpkgzeM1c7iGEmSiQEcgnpjQ3_JYAc9pz9n21xlOsfWt-l5YIp0c&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=BSaRwfiaVTPxP2WYdEE44w&_nc_ss=78389&oh=00_AQWGNctmCoFfxF_WYZDYPnIeiDs3XoIYYhDxq3ca0yPBvg&oe=6B116502",
+      "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/927574699_2205155060323427_8561800607175253839_n.png?stp=dst-jpg_tt6&cstp=mx1495x996&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1351onJ09AQ7kNvwGsdm3D&_nc_oc=AdoOtwOzGAiULuxGpkgzeM1c7iGEmSiQEcgnpjQ3_JYAc9pz9n21xlOsfWt-l5YIp0c&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=BSaRwfiaVTPxP2WYdEE44w&_nc_ss=78389&oh=00_AQWGNctmCoFfxF_WYZDYPnIeiDs3XoIYYhDxq3ca0yPBvg&oe=6B116502",
+      "description": "Información oficial de la UNA Puno sobre RECTOR DANTE SALAS SUPERVISA FUNCIONAMIENTO DEL COMEDOR UNIVERSITARIO EN LA SEDE JULI DE LA UNA PUNO.",
+      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02wwKSdCAJYT6uGLJMP2e8KPjE4eM8DopTDmq6LQ67vLoiXDX1AxZ3gWfrYzDCPx5Kl?__cft__[0]=AZj7Jctr3o5aKXF-_j21T08-g3enYcK7BPMymxaUrrPUcNGvLe4L0fgW-yJLf4dIpQmf-CC-E9GEhSl_QMY25K-YRUbTRg3QJqia3_J_OgTA-h08sUTbSs2EQO7cKQw_ZMfrOUGcFNl4OwQQ8rZua1SQ_2I5bT2McyRSCsVyNBp2cGpIZ7FvkbUiOVg&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-11-29T02:40:57.869939+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "RECTOR DE LA UNA Y AUNAP SE REÚNEN CON SENADOR MANCHA POR LEY 32680 Y PAGO DOCENTE",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-11-28T21:42:27.447339+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "CIENCIAS SOCIALES FORTALECE EL DESARROLLO HUMANO DESDE LA FORMACIÓN Y LA INVESTIGACIÓN CON E...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "deportes",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-11-28T14:04:41.249119+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "DANTE SALAS PLANTEA MAYOR PRESUPUESTO PARA UNIVERSIDADES PÚBLICAS EN REUNIÓN DE RECTORES CON...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "cultura",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-11-28T14:04:41.249119+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "#INGENIERODESISTEMAS",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "investigacion",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-11-28T14:04:41.249119+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "SABERES ANDINOS Y AMAZÓNICOS EN DEBATE ACADÉMICO EN EL PRIMER CONGRESO INTERNACIONAL DE LA U...",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "institucional",
-      "category_label": "Actualidad Universitaria",
-      "badge": "UNA Puno",
-      "date": "26 Nov 2026, 18:26 UTC",
-      "published_at": "2026-11-26T18:26:42.480000+00:00",
-      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/932046585_1196759702915593_5507390828104098148_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=c8dUqr6wNrMQ7kNvwE0KWs1&_nc_oc=AdqCd2mpArgUiamL3dRmiwfRq5R7AnU0LyHauKLM1eGMdNsDZbJ0Q-o_OHi5rfGVJxg&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qU4qUyQ1D8PgQ2Q__rEbEw&_nc_ss=78389&oh=00_AQXUGXSz7bFpegkSoc5I4Vd-o9-6zRKwebNmfEPWk4iw1A&oe=6B0EFBA8",
-      "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/932046585_1196759702915593_5507390828104098148_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s590x590&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=c8dUqr6wNrMQ7kNvwE0KWs1&_nc_oc=AdqCd2mpArgUiamL3dRmiwfRq5R7AnU0LyHauKLM1eGMdNsDZbJ0Q-o_OHi5rfGVJxg&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=qU4qUyQ1D8PgQ2Q__rEbEw&_nc_ss=78389&oh=00_AQXUGXSz7bFpegkSoc5I4Vd-o9-6zRKwebNmfEPWk4iw1A&oe=6B0EFBA8",
-      "description": "Información oficial de la UNA Puno sobre Saberes andinos y amazónicos en debate académico en el primer congreso internacional de la UNA Puno.",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02r5TP2nWMwLW5HJ7Mb3G5TPtfGGWEaqHCZ4GAVs1KR6QJtH4gp9ys66opKd3TQcmSl?__cft__[0]=AZiTH6A9t35Qfka3F2h91LpzZMt7BfpvEySZHihe7EDBYqTVTbMUoS684SWKg_vQ5826vYs8bfu9gE0rjpZJ2DhUF85Gsuc9TBGM41c_GKteb7xrU8tmwbgHC6auKiUT6erbK1HwNcMuC5D2rqKwW9jFqYGiHfQyDdTuqVEsS8UA_zHpVjB0yJd3Fb8&__tn__=%2CO%2CP-R",
-      "likes": 1400,
-      "shares": 260,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-11-27T05:27:20.987780+00:00"
     }
   ]
 }
