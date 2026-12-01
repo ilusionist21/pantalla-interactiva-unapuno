@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-11-30T01:22:40.086229+00:00",
+    "last_sync": "2026-12-01T12:01:12.205226+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "COMUNICADO",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "01 Dec 2026, 00:00 UTC",
+      "published_at": "2026-12-01T00:00:32.959000+00:00",
+      "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/935565842_1610436724455366_2659752123250882293_n.jpg?stp=dst-jpg_tt6&cstp=mx1894x2048&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p6x5k4VuhX4Q7kNvwHbe9LY&_nc_oc=AdrRgRjkQyqB-Oe9hH8d4iB7THq2Ig4tF1c4KeNDRtrdlCgcrgXj0JnCPnEBf5h4p9o&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=wfZW9BrEK_TvRIXTzozF6g&_nc_ss=78389&oh=00_AQVsu6__34OnBxp5cw-F57OeeP854rBIqaOvxY_2EqXuyw&oe=6B1470BF",
+      "thumbnail": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/935565842_1610436724455366_2659752123250882293_n.jpg?stp=dst-jpg_tt6&cstp=mx1894x2048&ctp=p180x540&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=p6x5k4VuhX4Q7kNvwHbe9LY&_nc_oc=AdrRgRjkQyqB-Oe9hH8d4iB7THq2Ig4tF1c4KeNDRtrdlCgcrgXj0JnCPnEBf5h4p9o&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=wfZW9BrEK_TvRIXTzozF6g&_nc_ss=78389&oh=00_AQVsu6__34OnBxp5cw-F57OeeP854rBIqaOvxY_2EqXuyw&oe=6B1470BF",
+      "description": "La Oficina de Secretaría General de la Universidad Nacional del Altiplano de Puno, a través de la Subunidad de Grados y Títulos, hace de conocimiento a lo",
+      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid0YG7VaYJWLLYopRRgfEQWWhEE9APPk7vxGki5L6U5zx76Xu9x7FGjqBQgj9xCKLgQl?__cft__[0]=AZhh8DZPb6h5_HTJhuvCrWGYJykF795q-IDPcznPKHCnfybswf9tKad_DtFQ6tOp-j9mzxziKBB1U_I-trnFSFocjyasTnD9uCXBivIH4w3TI5pBm9QQ69QPt8lMhnbZq7ETZyFwLNpAM0teDsDvtVhUxns_dMNdSaWDjmN0JNuSYOegm4EsR4ETxhs&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-12-01T12:01:12.205226+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "SALUD PREVENTIVA EN LA UNA PUNO: EL MODELO QUE INTEGRÓ A LAS UNIVERSIDADES PROMOTORAS DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-11-30T01:22:40.086229+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "RECTOR DANTE SALAS SUPERVISA FUNCIONAMIENTO DEL COMEDOR UNIVERSITARIO EN LA SEDE JULI DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "deportes",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-11-29T19:10:27.299619+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "INNOVACIÓN TECNOLÓGICA E INTELIGENCIA ARTIFICIAL IMPULSARON SOLUCIONES A LOS DESAFÍOS DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "cultura",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-11-29T19:10:27.299619+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "RECTOR DE LA UNA Y AUNAP SE REÚNEN CON SENADOR MANCHA POR LEY 32680 Y PAGO DOCENTE",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-11-28T21:42:27.447339+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "CIENCIAS SOCIALES FORTALECE EL DESARROLLO HUMANO DESDE LA FORMACIÓN Y LA INVESTIGACIÓN CON E...",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "deportes",
-      "category_label": "Deporte Universitario",
-      "badge": "Logro Histórico",
-      "date": "28 Nov 2026, 01:04 UTC",
-      "published_at": "2026-11-28T01:04:41.165000+00:00",
-      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/928394938_1662765545811339_7586215822251264504_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_nV6Y86y0rAQ7kNvwHLRByD&_nc_oc=Adpz4DJs3pOTqAHh0m7QtaFb7EJv8qGErRr7Ec5a7s1qNbVQVukXhlDXxwB7OaH_2wU&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=HZ5X_4G5ibOnIkgGVWF3-Q&_nc_ss=78389&oh=00_AQWoc_Y-nPuTTdwVprWfwZBuSwSlYe2byP3JIar6DVXazQ&oe=6B10CC4F",
-      "thumbnail": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.99422-6/928394938_1662765545811339_7586215822251264504_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s590x590&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=_nV6Y86y0rAQ7kNvwHLRByD&_nc_oc=Adpz4DJs3pOTqAHh0m7QtaFb7EJv8qGErRr7Ec5a7s1qNbVQVukXhlDXxwB7OaH_2wU&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=HZ5X_4G5ibOnIkgGVWF3-Q&_nc_ss=78389&oh=00_AQWoc_Y-nPuTTdwVprWfwZBuSwSlYe2byP3JIar6DVXazQ&oe=6B10CC4F",
-      "description": "Información oficial de la UNA Puno sobre Ciencias sociales fortalece el desarrollo humano desde la formación y la investigación con el 100% de sus escuelas profesionales acreditadas.",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid0KgUhKaMpYCurPvdWhWMjvsUCLRP13tQCdvVdXNyupuMkxR8zWrAffnz7Sz1NZFsnl?__cft__[0]=AZihaxnp6AyB2GmxedSTuKgrXeTQIeIAlCHPSlefaiC3JbiV8OZbrbXVgTEgR17QPaeuhro-4oKq5nr60CbdYrwWHQBve0_NO2eDdQIHzxrzbqQP44svMVAuIJ-ify0TwYq08FkV0nAqEOGPGPKXEezZhy14IwC9IempHKAB6y_Ji0SNDONOJ5FxbPA&__tn__=%2CO%2CP-R",
-      "likes": 1720,
-      "shares": 335,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-11-28T14:04:41.249119+00:00"
     }
   ]
 }
