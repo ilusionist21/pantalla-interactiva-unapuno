@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-12-02T10:44:33.991978+00:00",
+    "last_sync": "2026-12-03T12:57:57.796968+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "¡ESTAMOS EN VIVO!",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "02 Dec 2026, 23:57 UTC",
+      "published_at": "2026-12-02T23:57:02.589000+00:00",
+      "image": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/896155111_1149025621236436_3426085301286670993_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=032300&_nc_ohc=-9-lfeZDkpsQ7kNvwFaGN-1&_nc_oc=AdoIXMOU4MXoKm2sf47dZsgoEgMSJQZ7mLhHSq89ncVd0Ii-y2i4IUwK5CyxUI8kIH4&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Y4RPIaeHboH3uqdDPXLD9g&_nc_ss=78389&oh=00_AQVoENhTF-oUkSKQqmGhwXYDwlZxwXR3leRSc9L1IciNtQ&oe=6B174ED1",
+      "thumbnail": "https://scontent-atl3-2.xx.fbcdn.net/v/t15.5256-10/896155111_1149025621236436_3426085301286670993_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x1080&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=032300&_nc_ohc=-9-lfeZDkpsQ7kNvwFaGN-1&_nc_oc=AdoIXMOU4MXoKm2sf47dZsgoEgMSJQZ7mLhHSq89ncVd0Ii-y2i4IUwK5CyxUI8kIH4&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Y4RPIaeHboH3uqdDPXLD9g&_nc_ss=78389&oh=00_AQVoENhTF-oUkSKQqmGhwXYDwlZxwXR3leRSc9L1IciNtQ&oe=6B174ED1",
+      "description": "Encendido del árbol navideño en el edificio de Rectorado de la UNA Puno.",
+      "facebook_url": "https://www.facebook.com/unapunooficial/videos/1147617738247760/?__cft__[0]=AZjFggL13ySXJ0_ddfevOZAWi6mcGT8o7UgoFy0R4N-mNnsiSouFtnFxJY7PT7sN6MiKCi_4n6B9LvkyDRfhxUp-FMFBcoxeskNIhWPLiYX3Tf9iPRny3FO_e7BZFq8-fqSUH0Q-9DvhSayNa3gs4Y9rOUsCpgLjg7HnAjcEI4qGNWn7ShGBrBrRPbo6xHU0Czc&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-12-03T12:57:57.796968+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "COMUNICADO",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-12-02T10:44:33.991978+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "SALUD PREVENTIVA EN LA UNA PUNO: EL MODELO QUE INTEGRÓ A LAS UNIVERSIDADES PROMOTORAS DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-11-30T01:22:40.086229+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "RECTOR DANTE SALAS SUPERVISA FUNCIONAMIENTO DEL COMEDOR UNIVERSITARIO EN LA SEDE JULI DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "deportes",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-11-29T19:10:27.299619+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "INNOVACIÓN TECNOLÓGICA E INTELIGENCIA ARTIFICIAL IMPULSARON SOLUCIONES A LOS DESAFÍOS DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "cultura",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-11-29T19:10:27.299619+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "RECTOR DE LA UNA Y AUNAP SE REÚNEN CON SENADOR MANCHA POR LEY 32680 Y PAGO DOCENTE",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "institucional",
-      "category_label": "Actualidad Universitaria",
-      "badge": "UNA Puno",
-      "date": "28 Nov 2026, 03:41 UTC",
-      "published_at": "2026-11-28T03:41:48.576000+00:00",
-      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/931865112_1163610619473896_5379994520100461817_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Jx2r98kWuWMQ7kNvwEImPM0&_nc_oc=AdpXOArMqmEnbw6PBRX84Hcx9zzhD6uPtRTw3Xx9NRbwa8bepcIkS6ceQlU5E84iB-Q&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hZjH7R7-yKqW8MMWZli7Yg&_nc_ss=78389&oh=00_AQV6fKy1ZQaK47bkxU14oP1DcrnU_uxPoq9vmpRjTj7ehg&oe=6B112696",
-      "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/931865112_1163610619473896_5379994520100461817_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s590x590&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Jx2r98kWuWMQ7kNvwEImPM0&_nc_oc=AdpXOArMqmEnbw6PBRX84Hcx9zzhD6uPtRTw3Xx9NRbwa8bepcIkS6ceQlU5E84iB-Q&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=hZjH7R7-yKqW8MMWZli7Yg&_nc_ss=78389&oh=00_AQV6fKy1ZQaK47bkxU14oP1DcrnU_uxPoq9vmpRjTj7ehg&oe=6B112696",
-      "description": "Información oficial de la UNA Puno sobre Rector de la UNA y AUNAP se reúnen con senador Mancha por Ley 32680 y pago docente.",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02RQ3FUtUXUcZvbGnp6xyXzYHCjSaC1bPwW9jHvKjDQ99JHE3Vqqhn6gCivWk7foWyl?__cft__[0]=AZg2cAio540K6rRJY0FNMcmN1luZV6HqAFl8pCnavvCjSG3I3jdjLH0HzVA-_c8qepEk4zA0K1n_XHdqC2aE5h2_4_rzImjukcZZWtFXJjKPOdyyy5YtacltuIN5P_VOUd3Z6nUDMeNYrEz5rXt_ywJOejDZErdggUtTQDpetZ1ChezCFhd3oT_lIOc&__tn__=%2CO%2CP-R",
-      "likes": 1400,
-      "shares": 260,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-11-28T21:42:27.447339+00:00"
     }
   ]
 }
