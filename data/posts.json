@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-12-04T17:09:32.724584+00:00",
+    "last_sync": "2026-12-05T15:59:07.860178+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "LA UNIVERSIDAD NACIONAL DEL ALTIPLANO EXPRESA SU SALUDO INSTITUCIONAL AL DR. OSWALDO MAMANI ...",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "05 Dec 2026, 11:58 UTC",
+      "published_at": "2026-12-05T11:58:28.936000+00:00",
+      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/939636983_2651517261944090_2520150542019138596_n.png?stp=dst-jpg_tt6&cstp=mx1485x1600&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ED7BEUyxA5oQ7kNvwG8LTSt&_nc_oc=AdoTzWl8D-GCi_tdDm5ahleVK7zgbyZ19fj8NnuiDodHZmQN_s6sSMBGbTLErg6o_uE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=aTJkgpzljtOlTi2IzQwaYQ&_nc_ss=78389&oh=00_AQWbZVG5d-r6r_zg4T2nEgXzVzXbK06ANWDGx-ES67jRXg&oe=6B19F52F",
+      "thumbnail": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/939636983_2651517261944090_2520150542019138596_n.png?stp=dst-jpg_tt6&cstp=mx1485x1600&ctp=p180x540&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ED7BEUyxA5oQ7kNvwG8LTSt&_nc_oc=AdoTzWl8D-GCi_tdDm5ahleVK7zgbyZ19fj8NnuiDodHZmQN_s6sSMBGbTLErg6o_uE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=aTJkgpzljtOlTi2IzQwaYQ&_nc_ss=78389&oh=00_AQWbZVG5d-r6r_zg4T2nEgXzVzXbK06ANWDGx-ES67jRXg&oe=6B19F52F",
+      "description": "Información oficial de la UNA Puno sobre La Universidad Nacional del Altiplano expresa su saludo institucional al Dr. Oswaldo Mamani Coaquira, por su elección como presidente de la Corte Superior de Justici.",
+      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02nE8GR9kTVo9Wn6qMLk3Fru5cpmB8wd1kvrcu9m2bPm7c7Y8XyBqQcpE1zyWh54Etl?__cft__[0]=AZi_ITT28g-SEhiHaFYUQKF3Eg5cG_XQWd707Ssx1WYq6oQAWmSIDfeUd6u8Cm-heRGNGekcMIE07AZ-oUbU6uOGO4XvAJNYLhmS6ETfyRmKyIqosqIoRgS8zXHsYisYcLQRuSScY_3hqRe1YeFzluci5oT1NV46nvppeXvAVH2ysiMdp7yqN50q2wQ&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-12-05T15:59:07.860178+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "¡ESTAMOS EN VIVO!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-12-04T17:09:32.724584+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "¡MÁS LOGROS DE LA UNA PUNO!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-12-04T08:17:30.943109+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "COMUNICADO",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-12-02T10:44:33.991978+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "SALUD PREVENTIVA EN LA UNA PUNO: EL MODELO QUE INTEGRÓ A LAS UNIVERSIDADES PROMOTORAS DE LA ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-11-30T01:22:40.086229+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "RECTOR DANTE SALAS SUPERVISA FUNCIONAMIENTO DEL COMEDOR UNIVERSITARIO EN LA SEDE JULI DE LA ...",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "deportes",
-      "category_label": "Deporte Universitario",
-      "badge": "Logro Histórico",
-      "date": "29 Nov 2026, 02:10 UTC",
-      "published_at": "2026-11-29T02:10:27.225000+00:00",
-      "image": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/927574699_2205155060323427_8561800607175253839_n.png?stp=dst-jpg_tt6&cstp=mx1495x996&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1351onJ09AQ7kNvwGxIsSh&_nc_oc=Adpfen9vxBM8RdCslhP7L4TVfIabtIXaytVwS3BxCXVo669Vi_tJoF6yZKJRhFZMyq4&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=ZPx0z5izm1nACV-5Ay1G7g&_nc_ss=78389&oh=00_AQXCtUVjHdj6tiuIO91c30xwr_VQIzFuW45-U4tlIMUkWA&oe=6B124602",
-      "thumbnail": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.99422-6/927574699_2205155060323427_8561800607175253839_n.png?stp=dst-jpg_tt6&cstp=mx1495x996&ctp=s590x590&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=G1351onJ09AQ7kNvwGxIsSh&_nc_oc=Adpfen9vxBM8RdCslhP7L4TVfIabtIXaytVwS3BxCXVo669Vi_tJoF6yZKJRhFZMyq4&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=ZPx0z5izm1nACV-5Ay1G7g&_nc_ss=78389&oh=00_AQXCtUVjHdj6tiuIO91c30xwr_VQIzFuW45-U4tlIMUkWA&oe=6B124602",
-      "description": "Información oficial de la UNA Puno sobre RECTOR DANTE SALAS SUPERVISA FUNCIONAMIENTO DEL COMEDOR UNIVERSITARIO EN LA SEDE JULI DE LA UNA PUNO.",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02wwKSdCAJYT6uGLJMP2e8KPjE4eM8DopTDmq6LQ67vLoiXDX1AxZ3gWfrYzDCPx5Kl?__cft__[0]=AZhF8qatv3zUray1a30fyMXypP4po3zEZ-U_K8zbzr1eeAspkReR2DcWg-g41UI2_j3Y35zqstitDtlOuDOKFDQH1c5kO6fJRTWA-PSQjeuet8JVsNRDt8stx1NjgDDoS-EUxfU9oe2v9qjxgC9fjcLfsjHRRH07ksJzcsxCsNG7H7qbJRAn0q2mn18&__tn__=%2CO%2CP-R",
-      "likes": 1720,
-      "shares": 335,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-11-29T19:10:27.299619+00:00"
     }
   ]
 }
