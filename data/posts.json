@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-12-05T22:41:54.169452+00:00",
+    "last_sync": "2026-12-06T20:54:36.403117+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "UNA PUNO Y COLEGIO DE BIÓLOGOS TRABAJAN JUNTOS POR LA INVESTIGACIÓN Y LA EDUCACIÓN",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "06 Dec 2026, 15:53 UTC",
+      "published_at": "2026-12-06T15:53:57.543000+00:00",
+      "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/932045020_996504566446630_5062912155489370282_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ltn6NbKLhn8Q7kNvwEqlPC5&_nc_oc=AdoThULN0uu7gd197B4gO5Qw03lARetpwYjlCtg7GJmVEYVx1FZZ2748UrgIjwVMfKo&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=bGP7E4beEzLiNhdz2zjZ1w&_nc_ss=78389&oh=00_AQWNcDx_9iyg7jYn-d21x7gjpLYzott5S4Eg47LIzp9U4g&oe=6B1BB46E",
+      "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/932045020_996504566446630_5062912155489370282_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ltn6NbKLhn8Q7kNvwEqlPC5&_nc_oc=AdoThULN0uu7gd197B4gO5Qw03lARetpwYjlCtg7GJmVEYVx1FZZ2748UrgIjwVMfKo&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=bGP7E4beEzLiNhdz2zjZ1w&_nc_ss=78389&oh=00_AQWNcDx_9iyg7jYn-d21x7gjpLYzott5S4Eg47LIzp9U4g&oe=6B1BB46E",
+      "description": "Información oficial de la UNA Puno sobre UNA Puno y Colegio de Biólogos trabajan juntos por la investigación y la educación.",
+      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02p44Rjjqr1qryExvt5cik7XBRxsZRG6wkGdsSRpkMoB7sdLqBgQciBNouZshXUEg1l?__cft__[0]=AZiS9XpuPmg3WNpkrDwm_TwHN6UBcbB60ZGWm58RY7E35hZoAuh3RaaymPMK1YKJw5dimmKNgqd3-aKnGQd0dQAw-FHTjTf40HQWXKnuOqfiPiludx87kz-9GRdx7qP4OQwaffNdCdf2uYAVk7WdScjmrcOmxFZ6rCwhHOiDcyUOxaKhYz5Y6yIFBS4&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-12-06T20:54:36.403117+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "UNA PUNO COORDINA CON INDECI ACCIONES DE PREVENCIÓN ANTE EL FENÓMENO EL NIÑO Y EL DÉFICIT HÍ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-12-05T22:41:54.169452+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "LA UNIVERSIDAD NACIONAL DEL ALTIPLANO EXPRESA SU SALUDO INSTITUCIONAL AL DR. OSWALDO MAMANI ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-12-05T15:59:07.860178+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "¡ESTAMOS EN VIVO!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-12-04T17:09:32.724584+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "¡MÁS LOGROS DE LA UNA PUNO!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-12-04T08:17:30.943109+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "COMUNICADO",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "institucional",
-      "category_label": "Actualidad Universitaria",
-      "badge": "UNA Puno",
-      "date": "01 Dec 2026, 10:43 UTC",
-      "published_at": "2026-12-01T10:43:55.184000+00:00",
-      "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935565842_1610436724455366_2659752123250882293_n.jpg?stp=dst-jpg_tt6&cstp=mx1894x2048&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0TSv9GL6ywoQ7kNvwEQkH-I&_nc_oc=AdqqBV-a77S6RYpvRdKgows1Cij9BVl0sN2fMr3QVAQ4M_jn64Pbf5tCeXsi5D87Jks&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=1ZrEabPwf12i2dOWFVIJ_A&_nc_ss=78389&oh=00_AQWAP8YyKY6-55-tjPbdHjIWMjvV6cEIEqpPpSc0_hXsew&oe=6B15C23F",
-      "thumbnail": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/935565842_1610436724455366_2659752123250882293_n.jpg?stp=dst-jpg_tt6&cstp=mx1894x2048&ctp=p180x540&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=0TSv9GL6ywoQ7kNvwEQkH-I&_nc_oc=AdqqBV-a77S6RYpvRdKgows1Cij9BVl0sN2fMr3QVAQ4M_jn64Pbf5tCeXsi5D87Jks&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=1ZrEabPwf12i2dOWFVIJ_A&_nc_ss=78389&oh=00_AQWAP8YyKY6-55-tjPbdHjIWMjvV6cEIEqpPpSc0_hXsew&oe=6B15C23F",
-      "description": "La Oficina de Secretaría General de la Universidad Nacional del Altiplano de Puno, a través de la Subunidad de Grados y Títulos, hace de conocimiento a lo",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02bdbgCZf8MyAuLo2kSTcTedJj39Nfn38ByK5ardgsscRTJiM2VLm63onkhuZ7Q5Qfl?__cft__[0]=AZiNm5I-kUGPOSqhIJ_NecfaH8bzlg1pcL1MHlThC61iYfgA3QE4lp64giGYqjgNDemIzxQINz43U1YtoPtmij4RLeV3G7B-mLQVrCVoscTxJ_RpDza-eXMNEt805vWQ4u0bBppp2Rb4zUEh7zKzKUqY1J_ZRWP2eV0sENzb0GqZqBdzDScgPwYsf9Y&__tn__=%2CO%2CP-R",
-      "likes": 1400,
-      "shares": 260,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-12-02T10:44:33.991978+00:00"
     }
   ]
 }
