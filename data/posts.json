@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-12-09T07:07:21.288158+00:00",
+    "last_sync": "2026-12-09T22:24:49.031626+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "¡202 AÑOS DE LA BATALLA DE AYACUCHO!",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "09 Dec 2026, 15:23 UTC",
+      "published_at": "2026-12-09T15:23:53.810000+00:00",
+      "image": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/935921444_2643712249458635_7483374911812015132_n.png?stp=dst-jpg_tt6&cstp=mx1914x2048&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hLFi1tQScdUQ7kNvwHZ3bO2&_nc_oc=AdocjqqjVTZZJWYgAXQPzzgF5EO7Ph9PThLsxf3RXD1LZESWzcU1MssVO0dBplNQUJs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=td0gMnERg3HrVfGPrELLsw&_nc_ss=78389&oh=00_AQVWrucg725PfqbfuLtT_Q7zTs-1x9IqLcfzB6tacQ9C-A&oe=6B1FA082",
+      "thumbnail": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.99422-6/935921444_2643712249458635_7483374911812015132_n.png?stp=dst-jpg_tt6&cstp=mx1914x2048&ctp=p180x540&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=hLFi1tQScdUQ7kNvwHZ3bO2&_nc_oc=AdocjqqjVTZZJWYgAXQPzzgF5EO7Ph9PThLsxf3RXD1LZESWzcU1MssVO0dBplNQUJs&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=td0gMnERg3HrVfGPrELLsw&_nc_ss=78389&oh=00_AQVWrucg725PfqbfuLtT_Q7zTs-1x9IqLcfzB6tacQ9C-A&oe=6B1FA082",
+      "description": "Información oficial de la UNA Puno sobre ¡202 años de la Batalla de Ayacucho!.",
+      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid0UYySg79hX9z56FySvU47tXeMe86GeZJhrGfYZkKxftUDmDAcjs7Vrqdy2ny2h7rEl?__cft__[0]=AZjAL3lU73WEwPH953n4aQDsvNm79m6-Q2dhsB-sMfA47Yq-ppfQ2kuNOzdrnBmqla7sIGXmlscl6LWA97sCqwq2-2Tq_j_ef1Z-spxbBTvg3YptJwePyB8G2lVp_lt7JbtdGreZ3wb_v3Zwxf7SHA7FIsvVijSF5sV0gb1oy1aUz_9fTi40siTudyE&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-12-09T22:24:49.031626+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "VIII EXPOSICIÓN DE EVIDENCIAS DE LOGROS DE APRENDIZAJE 2026-II",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-12-09T07:07:21.288158+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "¡EL SIGUIENTE PASO ES SER PROFESIONAL!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-12-08T11:26:09.260381+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "UNA PUNO Y COLEGIO DE BIÓLOGOS TRABAJAN JUNTOS POR LA INVESTIGACIÓN Y LA EDUCACIÓN",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-12-07T11:46:09.294428+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "UNA PUNO COORDINA CON INDECI ACCIONES DE PREVENCIÓN ANTE EL FENÓMENO EL NIÑO Y EL DÉFICIT HÍ...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-12-05T22:41:54.169452+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "LA UNIVERSIDAD NACIONAL DEL ALTIPLANO EXPRESA SU SALUDO INSTITUCIONAL AL DR. OSWALDO MAMANI ...",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "institucional",
-      "category_label": "Actualidad Universitaria",
-      "badge": "UNA Puno",
-      "date": "05 Dec 2026, 11:58 UTC",
-      "published_at": "2026-12-05T11:58:28.936000+00:00",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/939636983_2651517261944090_2520150542019138596_n.png?stp=dst-jpg_tt6&cstp=mx1485x1600&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ED7BEUyxA5oQ7kNvwG8LTSt&_nc_oc=AdoTzWl8D-GCi_tdDm5ahleVK7zgbyZ19fj8NnuiDodHZmQN_s6sSMBGbTLErg6o_uE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=aTJkgpzljtOlTi2IzQwaYQ&_nc_ss=78389&oh=00_AQWbZVG5d-r6r_zg4T2nEgXzVzXbK06ANWDGx-ES67jRXg&oe=6B19F52F",
-      "thumbnail": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/939636983_2651517261944090_2520150542019138596_n.png?stp=dst-jpg_tt6&cstp=mx1485x1600&ctp=p180x540&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ED7BEUyxA5oQ7kNvwG8LTSt&_nc_oc=AdoTzWl8D-GCi_tdDm5ahleVK7zgbyZ19fj8NnuiDodHZmQN_s6sSMBGbTLErg6o_uE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=aTJkgpzljtOlTi2IzQwaYQ&_nc_ss=78389&oh=00_AQWbZVG5d-r6r_zg4T2nEgXzVzXbK06ANWDGx-ES67jRXg&oe=6B19F52F",
-      "description": "Información oficial de la UNA Puno sobre La Universidad Nacional del Altiplano expresa su saludo institucional al Dr. Oswaldo Mamani Coaquira, por su elección como presidente de la Corte Superior de Justici.",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid02nE8GR9kTVo9Wn6qMLk3Fru5cpmB8wd1kvrcu9m2bPm7c7Y8XyBqQcpE1zyWh54Etl?__cft__[0]=AZi_ITT28g-SEhiHaFYUQKF3Eg5cG_XQWd707Ssx1WYq6oQAWmSIDfeUd6u8Cm-heRGNGekcMIE07AZ-oUbU6uOGO4XvAJNYLhmS6ETfyRmKyIqosqIoRgS8zXHsYisYcLQRuSScY_3hqRe1YeFzluci5oT1NV46nvppeXvAVH2ysiMdp7yqN50q2wQ&__tn__=%2CO%2CP-R",
-      "likes": 1400,
-      "shares": 260,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-12-05T15:59:07.860178+00:00"
     }
   ]
 }
