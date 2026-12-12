@@ -5,13 +5,32 @@
     "location": "Puno, Perú (3,827 m.s.n.m.)",
     "facebook_page": "https://www.facebook.com/unapunooficial",
     "facebook_handle": "@unapunooficial",
-    "last_sync": "2026-12-11T20:23:36.510798+00:00",
+    "last_sync": "2026-12-12T10:41:41.389074+00:00",
     "sync_status": "OK - 5 URLs directas de Facebook",
     "auto_refresh_minutes": 15
   },
   "posts": [
     {
       "id": "fb-official-01",
+      "title": "SALUDO INSTITUCIONAL",
+      "subtitle": "Publicado en facebook.com/unapunooficial",
+      "category": "institucional",
+      "category_label": "Actualidad Universitaria",
+      "badge": "UNA Puno",
+      "date": "12 Dec 2026, 02:40 UTC",
+      "published_at": "2026-12-12T02:40:46.795000+00:00",
+      "image": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/932369342_1690511952612409_635246722047104421_n.png?stp=dst-jpg_tt6&cstp=mx1996x2048&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d_pWEjRGIvIQ7kNvwGNQYWk&_nc_oc=AdoJWIfy5eP_ObfMvDuhAReCqIrEMuXKZNq1U7BXCFimO9w3calEZA7S54CB7QBpT7Q&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=l0eIGcpJ4fFZzr6VrBdoEw&_nc_ss=78389&oh=00_AQUnBX0UQgpwI_gZTh0AVFK89MAF5wkhrv5Led0wPGAaJg&oe=6B22EE4E",
+      "thumbnail": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.99422-6/932369342_1690511952612409_635246722047104421_n.png?stp=dst-jpg_tt6&cstp=mx1996x2048&ctp=p526x296&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=d_pWEjRGIvIQ7kNvwGNQYWk&_nc_oc=AdoJWIfy5eP_ObfMvDuhAReCqIrEMuXKZNq1U7BXCFimO9w3calEZA7S54CB7QBpT7Q&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=l0eIGcpJ4fFZzr6VrBdoEw&_nc_ss=78389&oh=00_AQUnBX0UQgpwI_gZTh0AVFK89MAF5wkhrv5Led0wPGAaJg&oe=6B22EE4E",
+      "description": "Información oficial de la UNA Puno sobre SALUDO INSTITUCIONAL.",
+      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid0NCpyYcrjWKCEQE3ai8JWA4vpfiCWuUNYwBrAUpqpbQjKeXWMieMnTKvwezKHMuFVl?__cft__[0]=AZg3NgaPUgOHANRn36yW6j-bExbxQKZyxZM-Vkpi_-LfzXhOPyaN7yNybxBPHu7SGkd8y-zDz_LG0lXFIaHuBuL9XfSclYk7Yd0idYBIzJHWQqaPnArdQqMMKgTdL-tkaT6FXZa3ABbPKZ0JW5Qpjq3boPOjaAvbxspRwfKAMmh0KGK0D2RD9nQ6ezs&__tn__=%2CO%2CP-R",
+      "likes": 1400,
+      "shares": 260,
+      "featured": true,
+      "is_real_facebook": true,
+      "extracted_at": "2026-12-12T10:41:41.389074+00:00"
+    },
+    {
+      "id": "fb-official-02",
       "title": "INVESTIGACIONES SOSTENIBLES SOBRE EL LAGO TITICACA SE FORTALECEN CON COOPERACIÓN ENTRE LA UN...",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -30,7 +49,7 @@
       "extracted_at": "2026-12-11T20:23:36.510798+00:00"
     },
     {
-      "id": "fb-official-02",
+      "id": "fb-official-03",
       "title": "¡202 AÑOS DE LA BATALLA DE AYACUCHO!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -49,7 +68,7 @@
       "extracted_at": "2026-12-10T10:38:34.223966+00:00"
     },
     {
-      "id": "fb-official-03",
+      "id": "fb-official-04",
       "title": "VIII EXPOSICIÓN DE EVIDENCIAS DE LOGROS DE APRENDIZAJE 2026-II",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -68,7 +87,7 @@
       "extracted_at": "2026-12-09T07:07:21.288158+00:00"
     },
     {
-      "id": "fb-official-04",
+      "id": "fb-official-05",
       "title": "¡EL SIGUIENTE PASO ES SER PROFESIONAL!",
       "subtitle": "Publicado en facebook.com/unapunooficial",
       "category": "institucional",
@@ -85,25 +104,6 @@
       "featured": true,
       "is_real_facebook": true,
       "extracted_at": "2026-12-08T11:26:09.260381+00:00"
-    },
-    {
-      "id": "fb-official-05",
-      "title": "UNA PUNO Y COLEGIO DE BIÓLOGOS TRABAJAN JUNTOS POR LA INVESTIGACIÓN Y LA EDUCACIÓN",
-      "subtitle": "Publicado en facebook.com/unapunooficial",
-      "category": "institucional",
-      "category_label": "Actualidad Universitaria",
-      "badge": "UNA Puno",
-      "date": "06 Dec 2026, 16:45 UTC",
-      "published_at": "2026-12-06T16:45:13.062000+00:00",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/932045020_996504566446630_5062912155489370282_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ltn6NbKLhn8Q7kNvwH5RdUt&_nc_oc=AdrxAk65Ugfk4MGgtm9jZ6Zc1yQY_N-Bbfz7mPZ9P0FZ2j07uwFAq2eIx5d2fEK8gSs&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=6PjWMuc7H2MX6cWpP50Omw&_nc_ss=78389&oh=00_AQX44mLmdX0t0g4eyGZtak8ebKomK5WQVY8AxcxpVNHqzw&oe=6B1C5D2E",
-      "thumbnail": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.99422-6/932045020_996504566446630_5062912155489370282_n.png?stp=dst-jpg_tt6&cstp=mx2048x1365&ctp=s590x590&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=Ltn6NbKLhn8Q7kNvwH5RdUt&_nc_oc=AdrxAk65Ugfk4MGgtm9jZ6Zc1yQY_N-Bbfz7mPZ9P0FZ2j07uwFAq2eIx5d2fEK8gSs&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=6PjWMuc7H2MX6cWpP50Omw&_nc_ss=78389&oh=00_AQX44mLmdX0t0g4eyGZtak8ebKomK5WQVY8AxcxpVNHqzw&oe=6B1C5D2E",
-      "description": "Información oficial de la UNA Puno sobre UNA Puno y Colegio de Biólogos trabajan juntos por la investigación y la educación.",
-      "facebook_url": "https://www.facebook.com/unapunooficial/posts/pfbid0k2TiFveHLv95frRdK3e48VR6HzrVjy1waHekrmuh3jUqmGE1Tpgncsn5qsj9GaqLl?__cft__[0]=AZihqu_s_n4fj1Gs3sAFUnwcnM3APrPmMHIK3_FS7azMQnfSb8yBcR4x30Yz0OWSvb9Q_RMy88cYG1hCrMwUI5d1XRLaxV4bUoHjbYsmQu7RbyK3wXI1_j5bqoqNnRrBJfBtBxueKwh-X_tairolAIRG97QRUeDbRQWV_FrEaaSxj4GAdqubBhLsdjo&__tn__=%2CO%2CP-R",
-      "likes": 1400,
-      "shares": 260,
-      "featured": true,
-      "is_real_facebook": true,
-      "extracted_at": "2026-12-07T11:46:09.294428+00:00"
     }
   ]
 }
